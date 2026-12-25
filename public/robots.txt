@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://arcana-atlas.onrender.com/sitemap.xml
