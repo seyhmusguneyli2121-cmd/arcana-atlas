@@ -55,11 +55,11 @@ To publish on Render (takes ~2 minutes):
 ## Performance measurements
 - Production bundle: JS 478 KB (gzip 117 KB), CSS 26 KB (gzip 5.4 KB), HTML 1.3 KB.
 - Dev server cold start: ~277 ms.
-- Card images loaded from public-domain CDN (themystica.com, 1909 RWS), lazy-loaded.
+- Card images stored in the repo under public/cards/ (1909 RWS, public domain) and served locally, lazy-loaded.
 
 ## Known gaps / not done
 - Render service not created (no API access) — manual step above.
-- Images are hosted on an external CDN rather than in-repo; if that host changes, images break. (Chosen to keep the Git repo small and deployable.)
+- Images are now local in public/cards/ (~3 MB), so there is no CDN dependency.
 - Spread interpretation text is template-synthesized; not hand-authored per spread.
 - No automated Playwright/Vitest suite was added (build + manual browser checks only).
 - Mobile bottom nav shows only 5 items; full nav via top bar on desktop.

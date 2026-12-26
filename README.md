@@ -19,7 +19,7 @@ npm run preview
 ```
 
 ## Deploy (Render)
-Static site. Build command: `npm install && npm run build`. Publish dir: `dist`.
+The repo includes `render.yaml` (Render Blueprint). In the Render dashboard, choose **New > Blueprint**, connect the repo, and apply. Build command: `npm install && npm run build`. Publish dir: `dist`. Card images are served locally from `public/cards/`.
 
 ## Credits
 - Card images: 1909 Rider-Waite-Smith (Pamela Colman Smith), public domain.
